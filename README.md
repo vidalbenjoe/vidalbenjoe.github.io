@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Developer Portfolio
 
 A modern, responsive developer portfolio built with Next.js, TypeScript, and Tailwind CSS. This portfolio is configured to deploy automatically to GitHub Pages.
@@ -145,3 +146,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## Contributing
 
 Feel free to fork this project and customize it for your own portfolio!
+=======
+# vidalbenjoe.github.io
+My portfolio
+>>>>>>> f57cc98306c792924e6c6f15dedc21a87127e7df
