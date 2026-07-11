@@ -1,24 +1,32 @@
-import Header from '@/components/Header';
-import Hero from '@/components/Hero';
-import About from '@/components/About';
-import Skills from '@/components/Skills';
-import Projects from '@/components/Projects';
-import Contact from '@/components/Contact';
+import PortfolioHeader from "@/components/PortfolioHeader";
+import HeroIntroduction from "@/components/HeroIntroduction";
+import AboutProfile from "@/components/AboutProfile";
+import SelectedWork from "@/components/SelectedWork";
+import ExperienceTimeline from "@/components/ExperienceTimeline";
+import TechnicalPractice from "@/components/TechnicalPractice";
+import LeadershipEssay from "@/components/LeadershipEssay";
+import VentureFeature from "@/components/VentureFeature";
+import RecognitionIndex, { WritingIndex } from "@/components/RecognitionIndex";
+import ContactSection from "@/components/ContactSection";
+import PortfolioFooter from "@/components/PortfolioFooter";
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
-      <Header />
-      <Hero />
-      <About />
-      <Skills />
-      <Projects />
-      <Contact />
-      <footer className="bg-gray-900 dark:bg-black text-white py-8 text-center">
-        <p className="text-gray-400">
-          2026 Portfolio. Build by Benjoe Vidal using Next.js
-        </p>
-      </footer>
-    </main>
+    <>
+      <PortfolioHeader />
+      <main id="main-content">
+        <HeroIntroduction />
+        <AboutProfile />
+        <SelectedWork />
+        <ExperienceTimeline />
+        <TechnicalPractice />
+        <LeadershipEssay />
+        <VentureFeature />
+        <RecognitionIndex />
+        <WritingIndex />
+        <ContactSection />
+      </main>
+      <PortfolioFooter />
+    </>
   );
 }

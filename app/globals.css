@@ -1,45 +1,172 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f6f3ee;
+  --surface: #fbf9f6;
+  --foreground: #1c1917;
+  --muted-foreground: #57534e;
+  --primary: #1b4332;
+  --primary-soft: #2d6a4f;
+  --secondary: #3d5a80;
+  --border: #d6d3d1;
+  --focus-ring: #1b4332;
+  --rule: color-mix(in srgb, var(--border) 85%, var(--foreground));
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dark {
+  --background: #121110;
+  --surface: #1c1917;
+  --foreground: #f5f2eb;
+  --muted-foreground: #a8a29e;
+  --primary: #74a892;
+  --primary-soft: #95c4b0;
+  --secondary: #8fa6c4;
+  --border: #44403c;
+  --focus-ring: #95c4b0;
+  --rule: color-mix(in srgb, var(--border) 80%, var(--foreground));
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-border: var(--border);
+  --color-focus-ring: var(--focus-ring);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body), system-ui, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), Georgia, serif;
+    letter-spacing: -0.02em;
+    font-weight: 500;
+    line-height: 1.15;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--primary) 22%, transparent);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
-}
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display), Georgia, serif;
+  }
 
-html {
-  scroll-behavior: smooth;
-}
+  .font-body {
+    font-family: var(--font-body), system-ui, sans-serif;
+  }
 
-@keyframes fade-in {
-  from {
+  .container-page {
+    width: 100%;
+    max-width: 72rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+
+  .section-space {
+    padding-block: 5.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    .section-space {
+      padding-block: 7.5rem;
+    }
+  }
+
+  .section-rule {
+    border-top: 1px solid var(--rule);
+  }
+
+  .meta {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+  }
+
+  .text-link {
+    color: var(--foreground);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--primary) 45%, transparent);
+    text-underline-offset: 0.28em;
+    text-decoration-thickness: 1px;
+    transition: text-decoration-color 200ms var(--ease), color 200ms var(--ease);
+    cursor: pointer;
+  }
+
+  .text-link:hover {
+    color: var(--primary);
+    text-decoration-color: var(--primary);
+  }
+
+  .reveal {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(8px);
+    transition:
+      opacity 280ms var(--ease),
+      transform 280ms var(--ease);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
-.animate-fade-in {
-  animation: fade-in 1s ease-out;
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
 }

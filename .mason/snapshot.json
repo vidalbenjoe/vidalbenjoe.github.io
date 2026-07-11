@@ -1,0 +1,201 @@
+{
+  "version": 2,
+  "createdAt": "2026-07-11T17:19:16.917Z",
+  "updatedAt": "2026-07-11T17:27:23.074Z",
+  "gitHash": "5eaa9ce6aa91dec85ed4edd65e6b830d55590796",
+  "features": {
+    "portfolio-landing": {
+      "description": "Single-page editorial portfolio for Benjoe Vidal with hero through contact CTA",
+      "files": [
+        "app/page.tsx",
+        "app/layout.tsx",
+        "app/globals.css",
+        "components/Header.tsx",
+        "components/Hero.tsx",
+        "components/Footer.tsx"
+      ]
+    },
+    "design-system": {
+      "description": "Persisted UI UX Pro Max design tokens and creative direction",
+      "files": [
+        "design-system/benjoe-vidal-portfolio/MASTER.md",
+        "app/globals.css"
+      ]
+    },
+    "site-content-data": {
+      "description": "Typed content for projects, expertise, timeline, ventures, leadership, recognition, and site config",
+      "files": [
+        "data/site.ts",
+        "data/projects.ts",
+        "data/expertise.ts",
+        "data/timeline.ts",
+        "data/ventures.ts",
+        "data/leadership.ts",
+        "data/recognition.ts"
+      ]
+    },
+    "navigation-theme": {
+      "description": "Sticky nav, mobile menu, theme toggle, skip link, active section tracking",
+      "files": [
+        "components/Header.tsx",
+        "components/MobileNavigation.tsx",
+        "components/ThemeToggle.tsx"
+      ]
+    },
+    "expertise-section": {
+      "description": "Outcome-oriented expertise grid with expandable full stack",
+      "files": [
+        "components/ExpertiseGrid.tsx",
+        "data/expertise.ts"
+      ]
+    },
+    "featured-work": {
+      "description": "Case-study project cards and compact archive",
+      "files": [
+        "components/FeaturedProjects.tsx",
+        "components/ProjectCard.tsx",
+        "data/projects.ts"
+      ]
+    },
+    "ventures-spotlight": {
+      "description": "Differentiated Cirkulo+ and DeltaXync venture section",
+      "files": [
+        "components/VentureSpotlight.tsx",
+        "data/ventures.ts"
+      ]
+    },
+    "seo-static-export": {
+      "description": "Metadata, Person JSON-LD, sitemap, robots for GitHub Pages static export",
+      "files": [
+        "app/layout.tsx",
+        "app/sitemap.ts",
+        "app/robots.ts",
+        "public/og-image.svg",
+        "next.config.ts"
+      ]
+    },
+    "github-pages-deploy": {
+      "description": "CI workflow deploying Next static export to GitHub Pages",
+      "files": [
+        ".github/workflows/deploy.yml",
+        "next.config.ts"
+      ]
+    },
+    "editorial-design-system": {
+      "description": "Editorial portfolio design tokens: paper/ink palette, Newsreader + Public Sans, anti-SaaS rules",
+      "files": [
+        "design-system/benjoe-vidal-editorial-portfolio/MASTER.md",
+        "app/globals.css",
+        "app/layout.tsx"
+      ]
+    },
+    "editorial-portfolio-page": {
+      "description": "Single-page editorial portfolio composition from hero through contact",
+      "files": [
+        "app/page.tsx",
+        "components/PortfolioHeader.tsx",
+        "components/HeroIntroduction.tsx",
+        "components/AboutProfile.tsx",
+        "components/SelectedWork.tsx",
+        "components/ExperienceTimeline.tsx",
+        "components/TechnicalPractice.tsx",
+        "components/LeadershipEssay.tsx",
+        "components/VentureFeature.tsx",
+        "components/RecognitionIndex.tsx",
+        "components/ContactSection.tsx",
+        "components/PortfolioFooter.tsx"
+      ]
+    },
+    "selected-work": {
+      "description": "Varied editorial project features and index-style archive",
+      "files": [
+        "components/SelectedWork.tsx",
+        "components/ProjectFeature.tsx",
+        "data/projects.ts"
+      ]
+    },
+    "site-content": {
+      "description": "Typed editorial content for profile, work, experience, practice, leadership, ventures, recognition, writing",
+      "files": [
+        "data/site.ts",
+        "data/projects.ts",
+        "data/timeline.ts",
+        "data/expertise.ts",
+        "data/leadership.ts",
+        "data/ventures.ts",
+        "data/recognition.ts"
+      ]
+    },
+    "seo": {
+      "description": "Metadata, Person JSON-LD, sitemap, robots, OG image",
+      "files": [
+        "app/layout.tsx",
+        "app/sitemap.ts",
+        "app/robots.ts",
+        "public/og-image.svg"
+      ]
+    }
+  },
+  "flows": {
+    "page-composition": {
+      "description": "Home page assembles header, all sections, and footer from data-driven components",
+      "chain": [
+        "app/layout.tsx",
+        "app/page.tsx",
+        "components/Header.tsx",
+        "components/Hero.tsx",
+        "components/Introduction.tsx",
+        "components/ExpertiseGrid.tsx",
+        "components/CareerTimeline.tsx",
+        "components/FeaturedProjects.tsx",
+        "components/VentureSpotlight.tsx",
+        "components/LeadershipPrinciples.tsx",
+        "components/Recognition.tsx",
+        "components/ContactCTA.tsx",
+        "components/Footer.tsx"
+      ]
+    },
+    "theme-preference": {
+      "description": "Inline script sets dark class before paint; ThemeToggle persists preference",
+      "chain": [
+        "app/layout.tsx",
+        "components/ThemeToggle.tsx",
+        "app/globals.css"
+      ]
+    },
+    "project-content": {
+      "description": "Featured and archive projects rendered from typed project data",
+      "chain": [
+        "data/projects.ts",
+        "components/FeaturedProjects.tsx",
+        "components/ProjectCard.tsx"
+      ]
+    },
+    "page-read": {
+      "description": "Editorial reading order of the portfolio",
+      "chain": [
+        "app/layout.tsx",
+        "app/page.tsx",
+        "components/PortfolioHeader.tsx",
+        "components/HeroIntroduction.tsx",
+        "components/AboutProfile.tsx",
+        "components/SelectedWork.tsx",
+        "components/ExperienceTimeline.tsx",
+        "components/TechnicalPractice.tsx",
+        "components/LeadershipEssay.tsx",
+        "components/VentureFeature.tsx",
+        "components/RecognitionIndex.tsx",
+        "components/ContactSection.tsx",
+        "components/PortfolioFooter.tsx"
+      ]
+    },
+    "project-story": {
+      "description": "Featured projects rendered with alternating editorial layouts",
+      "chain": [
+        "data/projects.ts",
+        "components/SelectedWork.tsx",
+        "components/ProjectFeature.tsx"
+      ]
+    }
+  }
+}
