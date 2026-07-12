@@ -23,6 +23,10 @@ export const ventures: Venture[] = [
       "Partnerships across local institutions and commercial venues",
       "Mobile and cloud delivery with AI-assisted waste analytics",
     ],
+    link: {
+      label: "Visit Cirkulo+",
+      href: "https://cirkuloplus.com/",
+    },
   },
   {
     id: "stratalabs",

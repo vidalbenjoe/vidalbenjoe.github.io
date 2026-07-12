@@ -90,6 +90,7 @@ const personJsonLd = {
     "https://www.linkedin.com/in/vidalbenjoe/",
     "https://github.com/vidalbenjoe",
     "https://medium.com/@benjoe22",
+    "https://www.deviantart.com/vidalbenjoe",
   ],
 };
 

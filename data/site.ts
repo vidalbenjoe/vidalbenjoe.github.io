@@ -4,7 +4,7 @@ export const siteConfig = {
   title: "Technical Lead · Software Architect · Entrepreneur",
   url: "https://vidalbenjoe.github.io",
   description:
-    "Technical Lead and software architect with 11+ years across mobile engineering, fintech, cloud platforms, and sustainability technology. Co-Founder of Cirkulo+ and StrataLabs.",
+    "Technical Lead and software architect with 12+ years across mobile engineering, fintech, cloud platforms, and sustainability technology. Co-Founder of Cirkulo+ and StrataLabs.",
   ogImage: "/og-image.svg",
   location: "Philippines",
 } as const;
@@ -37,11 +37,17 @@ export const socialLinks = [
     detail: "medium.com/@benjoe22",
     external: true,
   },
+  {
+    href: "https://www.deviantart.com/vidalbenjoe",
+    label: "DeviantArt",
+    detail: "deviantart.com/vidalbenjoe",
+    external: true,
+  },
 ] as const;
 
 export const profileFacts = [
   { label: "Based in", value: "Philippines" },
-  { label: "Experience", value: "11+ years in software development" },
+  { label: "Experience", value: "12+ years in software development" },
   { label: "Role", value: "Technical Lead" },
   { label: "Ventures", value: "Co-Founder of Cirkulo+ and StrataLabs" },
   {

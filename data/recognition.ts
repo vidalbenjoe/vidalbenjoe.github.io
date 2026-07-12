@@ -22,7 +22,7 @@ export const recognitionItems: RecognitionItem[] = [
   {
     title: "Engineering leadership",
     detail:
-      "Led teams of 10+ engineers, including an eight-person Android team on Polaris RideCommand.",
+      "Led teams of 10+ engineers, including an eight-person Android team on an automotive telematics platform.",
   },
   {
     title: "Startup and sustainability initiatives",

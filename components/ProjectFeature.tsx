@@ -22,6 +22,26 @@ const visualCopy: Record<Project["visual"], { title: string; lines: string[] }> 
     title: "Media",
     lines: ["46 properties", "Analytics", "Personalization"],
   },
+  health: {
+    title: "Health",
+    lines: ["Wellness data", "iOS", "Australia"],
+  },
+  gaming: {
+    title: "Games",
+    lines: ["Android", "Interactive", "Boxing"],
+  },
+  consumer: {
+    title: "Consumer",
+    lines: ["Mobile retail", "Product flows", "Brand apps"],
+  },
+  mobility: {
+    title: "Mobility",
+    lines: ["NCR+", "Ride booking", "Everyday travel"],
+  },
+  culture: {
+    title: "Culture",
+    lines: ["Baybayin", "Interactive lessons", "Script practice"],
+  },
 };
 
 function ProjectVisual({ project }: { project: Project }) {
@@ -30,14 +50,14 @@ function ProjectVisual({ project }: { project: Project }) {
   if (project.image) {
     return (
       <figure className="group relative overflow-hidden border border-border bg-surface">
-        <div className="relative aspect-[16/10] w-full overflow-hidden md:aspect-[21/10]">
+        <div className="relative aspect-[16/10] w-full overflow-hidden bg-[color-mix(in_srgb,var(--surface)_70%,var(--background))] md:aspect-[21/10]">
           <Image
             src={project.image.src}
             alt={project.image.alt}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1152px"
-            className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-            priority={project.id === "polaris"}
+            className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.02] md:p-5"
+            priority={project.id === "bayad"}
           />
         </div>
         <figcaption className="border-t border-border px-5 py-4">
@@ -118,6 +138,18 @@ export default function ProjectFeature({ project, index }: Props) {
       <p className="meta !normal-case !tracking-normal">
         {project.technologies.join(" · ")}
       </p>
+      {project.link && (
+        <p>
+          <a
+            href={project.link.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-link"
+          >
+            {project.link.label}
+          </a>
+        </p>
+      )}
     </div>
   );
 

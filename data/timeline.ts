@@ -42,11 +42,11 @@ export const experienceEntries: ExperienceEntry[] = [
     id: "leadership",
     years: "Leadership",
     role: "Technical leadership",
-    organization: "Polaris RideCommand and engineering teams",
+    organization: "Enterprise telematics and engineering teams",
     description:
       "Directed multi-engineer teams, architecture standards, mentoring, and delivery on complex programs.",
     impact:
-      "Led teams of 10+ engineers, including an eight-person Android team on Polaris RideCommand.",
+      "Led teams of 10+ engineers, including an eight-person Android team on an automotive telematics platform.",
   },
   {
     id: "startups",

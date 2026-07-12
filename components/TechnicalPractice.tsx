@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { practiceGroups } from "@/data/expertise";
 import SectionReveal from "@/components/SectionReveal";
 
@@ -39,6 +40,33 @@ export default function TechnicalPractice() {
             </SectionReveal>
           ))}
         </div>
+
+        <SectionReveal className="mt-16 border-t border-border pt-10">
+          <div className="grid gap-6 lg:grid-cols-[14rem_1fr] lg:gap-10 lg:items-start">
+            <div>
+              <p className="meta">Tooling</p>
+              <h3 className="mt-3 font-display text-2xl">Working stack</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                A visual index of languages, platforms, cloud services, and delivery tools I use
+                across mobile, backend, payments, and product work.
+              </p>
+            </div>
+            <figure className="overflow-hidden border border-border bg-white">
+              <div className="relative aspect-[16/10] w-full sm:aspect-[2/1]">
+                <Image
+                  src="/tech-stack.png"
+                  alt="Tech stack collage including Flutter, Android Studio, Swift, Kotlin, Java, JavaScript, TypeScript, AWS, Firebase, Jenkins, Git, Jira, Figma, Postman, Xcode, TestFlight, and related tools"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 70vw"
+                  className="object-contain p-4 sm:p-6"
+                />
+              </div>
+              <figcaption className="border-t border-border px-4 py-3 text-sm text-muted-foreground">
+                Languages, cloud, CI/CD, databases, design, and delivery tooling
+              </figcaption>
+            </figure>
+          </div>
+        </SectionReveal>
       </div>
     </section>
   );
